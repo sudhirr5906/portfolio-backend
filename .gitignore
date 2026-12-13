@@ -1,0 +1,35 @@
+# Dependencies
+node_modules/
+
+# Build, coverage & cache
+dist/
+build/
+coverage/
+.cache/
+
+# Logs
+logs/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.log
+
+# Runtime local fallback uploads
+uploads/
+
+# Environment & secrets
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+*.key
+*.crt
+credentials*.json
+
+# Temporary & OS files
+tmp/
+*.tmp
+.DS_Store
+Thumbs.db
